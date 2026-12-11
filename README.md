@@ -330,7 +330,7 @@ document.addEventListener("keydown", function(event) {
 ```
 
 ## OUTPUT
-<img width="1185" height="732" alt="Screenshot 2026-12-11 114643" src="https://github.com/user-attachments/assets/bf064bcc-72f3-4fed-b8b6-43f3bec488c5" />
+<img width="1600" height="900" alt="java script calculator" src="https://github.com/user-attachments/assets/93633b93-af1f-40ae-8e50-3778fcbcd53c" />
 
 
 ## RESULT
